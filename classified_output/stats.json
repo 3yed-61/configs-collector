@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T11:31:14.849876+00:00",
-  "total": 2028,
-  "total_secure": 858,
-  "total_lite": 123,
+  "updated_at": "2026-12-20T16:43:00.502268+00:00",
+  "total": 1884,
+  "total_secure": 916,
+  "total_lite": 122,
   "protocols": {
     "vmess": {
       "total": 1,
@@ -10,17 +10,17 @@
       "lite": 1
     },
     "vless": {
-      "total": 898,
-      "secure": 836,
+      "total": 962,
+      "secure": 895,
       "lite": 50
     },
     "trojan": {
-      "total": 22,
-      "secure": 22,
-      "lite": 22
+      "total": 21,
+      "secure": 21,
+      "lite": 21
     },
     "ss": {
-      "total": 1107,
+      "total": 900,
       "secure": 0,
       "lite": 50
     },
